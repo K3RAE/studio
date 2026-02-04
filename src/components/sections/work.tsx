@@ -5,7 +5,7 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '../ui/button';
 import { AnimatedDiv, StaggeredList, StaggeredListItem } from '../motion';
 import { ArrowRight } from 'lucide-react';
-import { Card, CardContent } from '../ui/card';
+import { Card, CardContent, CardHeader, CardTitle } from '../ui/card';
 
 export function Work() {
   return (
@@ -37,21 +37,24 @@ export function Work() {
             const image = PlaceHolderImages.find((img) => img.id === project.id);
             return (
               <StaggeredListItem key={project.id}>
-                <Card className="group transform-gpu overflow-hidden rounded-2xl border-2 border-card bg-card transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:border-primary/50">
-                  <CardContent className="p-0">
-                    {image && (
-                      <div className="aspect-[3/4] overflow-hidden">
+                <Card className="group transform-gpu overflow-hidden rounded-2xl border-2 border-card bg-card text-left transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:border-primary/50">
+                  {image && (
+                    <CardContent className="p-0">
+                      <div className="aspect-[4/3] overflow-hidden">
                         <Image
                           src={image.imageUrl}
                           alt={image.description}
                           width={600}
-                          height={800}
+                          height={450}
                           className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                           data-ai-hint={image.imageHint}
                         />
                       </div>
-                    )}
-                  </CardContent>
+                    </CardContent>
+                  )}
+                  <CardHeader>
+                    <CardTitle className="text-xl">{project.name}</CardTitle>
+                  </CardHeader>
                 </Card>
               </StaggeredListItem>
             );

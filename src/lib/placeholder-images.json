@@ -1,28 +1,34 @@
 {
   "placeholderImages": [
     {
-      "id": "hero-creative-director",
-      "description": "A silhouette of a woman with curly hair and sunglasses against a vibrant orange and red gradient.",
-      "imageUrl": "https://images.unsplash.com/photo-1602566356438-dd36d35e989c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjcmVhdGl2ZSUyMGRpcmVjdG9yJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzcwMjI4OTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "creative director portrait"
+      "id": "hero-cinematic",
+      "description": "A dramatic shot of a vintage car driving down a desert road at sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaW5lbWF0aWMlMjBjYXJ8ZW58MHx8fHwxNzEyODc3ODU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cinematic car"
     },
     {
-      "id": "project-puffer-jacket",
-      "description": "A black puffer jacket hanging from a metal hook.",
-      "imageUrl": "https://images.unsplash.com/photo-1552327359-d86398116072?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwdWZmZXIlMjBqYWNrZXR8ZW58MHx8fHwxNzcwMTQ4ODAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "puffer jacket"
+      "id": "about-filmmaker",
+      "description": "A filmmaker looking through a camera viewfinder, silhouetted against a bright light.",
+      "imageUrl": "https://images.unsplash.com/photo-1528913214227-f4049815b839?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmaWxtbWFrZXJ8ZW58MHx8fHwxNzEyODc4MDMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "filmmaker camera"
     },
     {
-      "id": "project-headphones",
-      "description": "A person wearing modern headphones, in monochrome.",
-      "imageUrl": "https://images.unsplash.com/photo-1614631446449-e2c7a0cc1428?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwaGVhZHBob25lc3xlbnwwfHx8fDE3NzAxNjIzNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "person headphones"
+      "id": "project-neon-city",
+      "description": "A person standing in a futuristic city street at night, illuminated by neon signs.",
+      "imageUrl": "https://images.unsplash.com/photo-1544465359-0f4ac6ba5448?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaW5lbWF0aWMlMjBuZW9ufGVufDB8fHx8MTcxMjg3NzkzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neon city"
     },
     {
-      "id": "project-cosmetic-bottle",
-      "description": "A sleek, black cosmetic bottle with a white label, resting on a rock.",
-      "imageUrl": "https://images.unsplash.com/photo-1694101395722-d6bd8e2b0ec4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29zbWV0aWMlMjBib3R0bGV8ZW58MHx8fHwxNzcwMTMwOTYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "cosmetic bottle"
+      "id": "project-forest-mist",
+      "description": "A lone figure walking on a path through a dark, misty forest.",
+      "imageUrl": "https://images.unsplash.com/photo-1500332363548-69036a554203?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjaW5lbWF0aWMlMjBmb3Jlc3R8ZW58MHx8fHwxNzEyODc4MDAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "forest mist"
+    },
+    {
+      "id": "project-desert-drive",
+      "description": "An aerial view of a car driving on a winding road through a vast desert landscape.",
+      "imageUrl": "https://images.unsplash.com/photo-1533475359483-28c8a412c6a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaW5lbWF0aWMlMjBkZXNlcnR8ZW58MHx8fHwxNzEyODc4MDc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desert road"
     }
   ]
 }

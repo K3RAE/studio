@@ -3,9 +3,13 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 import { siteConfig } from '@/lib/data';
 import { cn } from '@/lib/utils';
-import { Manrope } from 'next/font/google';
+import { Poppins } from 'next/font/google';
 
-const manrope = Manrope({ subsets: ['latin'], variable: '--font-manrope' });
+const poppins = Poppins({
+  subsets: ['latin'],
+  weight: ['400', '600', '700', '900'],
+  variable: '--font-poppins',
+});
 
 export const metadata: Metadata = {
   title: {
@@ -13,9 +17,9 @@ export const metadata: Metadata = {
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
-  keywords: ['creative director', 'portfolio', 'design', 'branding'],
-  authors: [{ name: 'Folioblox' }],
-  creator: 'Folioblox',
+  keywords: ['cinematic', 'portfolio', 'filmmaker', 'video production', 'visual effects'],
+  authors: [{ name: 'Astra Collective' }],
+  creator: 'Astra Collective',
   openGraph: {
     type: 'website',
     locale: 'en_US',
@@ -28,14 +32,14 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: siteConfig.name,
     description: siteConfig.description,
-    creator: '@folioblox',
+    creator: '@astracollective',
   },
 };
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: '(prefers-color-scheme: dark)', color: '#141414' },
-    { media: '(prefers-color-scheme: light)', color: '#141414' },
+    { media: '(prefers-color-scheme: dark)', color: '#09090b' },
+    { media: '(prefers-color-scheme: light)', color: '#09090b' },
   ],
 };
 
@@ -46,7 +50,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={cn('font-body antialiased min-h-screen bg-background dark', manrope.variable)}>
+      <body className={cn('font-body antialiased min-h-screen bg-background dark', poppins.variable)}>
         {children}
         <Toaster />
       </body>

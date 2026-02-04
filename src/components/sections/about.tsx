@@ -4,7 +4,7 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { AnimatedDiv } from '../motion';
 
 export function About() {
-  const image = PlaceHolderImages.find((img) => img.id === 'about-us');
+  const image = PlaceHolderImages.find((img) => img.id === 'about-filmmaker');
 
   return (
     <section id="about" className="py-24 sm:py-32 bg-secondary">
