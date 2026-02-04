@@ -1,34 +1,28 @@
 {
   "placeholderImages": [
     {
-      "id": "hero-background",
-      "description": "A moody, cinematic landscape at dusk.",
-      "imageUrl": "https://images.unsplash.com/photo-1566882900475-0b9a77cf5bd0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2luZW1hdGljJTIwbGFuZHNjYXBlfGVufDB8fHx8MTc3MDIyODU5MXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "cinematic landscape"
+      "id": "hero-creative-director",
+      "description": "A silhouette of a woman with curly hair and sunglasses against a vibrant orange and red gradient.",
+      "imageUrl": "https://images.unsplash.com/photo-1602566356438-dd36d35e989c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjcmVhdGl2ZSUyMGRpcmVjdG9yJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzcwMjI4OTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "creative director portrait"
     },
     {
-      "id": "astra-prod",
-      "description": "A focused shot of a video editing timeline on a monitor.",
-      "imageUrl": "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2aWRlbyUyMGVkaXRpbmd8ZW58MHx8fHwxNzcwMjI3MTEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "video editing"
+      "id": "project-puffer-jacket",
+      "description": "A black puffer jacket hanging from a metal hook.",
+      "imageUrl": "https://images.unsplash.com/photo-1552327359-d86398116072?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwdWZmZXIlMjBqYWNrZXR8ZW58MHx8fHwxNzcwMTQ4ODAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "puffer jacket"
     },
     {
-      "id": "astra-music",
-      "description": "Close up on a mixing board or musical instrument in a dimly lit studio.",
-      "imageUrl": "https://images.unsplash.com/photo-1563330232-57114bb0823c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtdXNpYyUyMHByb2R1Y3Rpb258ZW58MHx8fHwxNzcwMjI4NTkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "music production"
+      "id": "project-headphones",
+      "description": "A person wearing modern headphones, in monochrome.",
+      "imageUrl": "https://images.unsplash.com/photo-1614631446449-e2c7a0cc1428?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwaGVhZHBob25lc3xlbnwwfHx8fDE3NzAxNjIzNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person headphones"
     },
     {
-      "id": "astra-extras",
-      "description": "A candid, fun shot of people with cameras or creative gear.",
-      "imageUrl": "https://images.unsplash.com/photo-1627440667740-397620063835?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjcmVhdGl2ZSUyMGZ1bnxlbnwwfHx8fDE3NzAyMjg1OTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "creative fun"
-    },
-    {
-      "id": "about-us",
-      "description": "A silhouette of a film crew against a sunset.",
-      "imageUrl": "https://images.unsplash.com/photo-1632187981988-40f3cbaeef5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmaWxtJTIwY3Jld3xlbnwwfHx8fDE3NzAxNDkxMjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "film crew"
+      "id": "project-cosmetic-bottle",
+      "description": "A sleek, black cosmetic bottle with a white label, resting on a rock.",
+      "imageUrl": "https://images.unsplash.com/photo-1694101395722-d6bd8e2b0ec4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29zbWV0aWMlMjBib3R0bGV8ZW58MHx8fHwxNzcwMTMwOTYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cosmetic bottle"
     }
   ]
 }

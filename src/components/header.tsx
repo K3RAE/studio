@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, ArrowRight } from 'lucide-react';
 import { cta, navLinks, siteConfig } from '@/lib/data';
 import { cn } from '@/lib/utils';
 import { Button } from './ui/button';
@@ -26,26 +26,29 @@ export function Header() {
   return (
     <header
       className={cn(
-        'sticky top-0 z-50 w-full transition-all duration-300',
-        isScrolled ? 'border-b border-border/60 bg-background/80 backdrop-blur-sm' : 'bg-transparent'
+        'sticky top-0 z-50 w-full transition-colors duration-300',
+        isScrolled ? 'bg-background/80 backdrop-blur-sm' : 'bg-transparent'
       )}
     >
-      <div className="container mx-auto flex h-20 items-center justify-between px-6">
+      <div className="container mx-auto flex h-24 items-center justify-between px-6">
         <Link href="/" className="flex items-center" aria-label={`${siteConfig.name} homepage`}>
           <Logo />
         </Link>
-        <nav className="hidden items-center space-x-2 md:flex">
+        <nav className="hidden items-center space-x-8 md:flex">
           {navLinks.map((link) => (
-            <Button key={link.name} variant="ghost" asChild>
+            <Button key={link.name} variant="ghost" asChild className="text-foreground/70 hover:text-foreground">
               <Link href={link.href}>{link.name}</Link>
             </Button>
           ))}
-          <div className="pl-2">
-            <Button asChild className="font-bold">
-              <Link href={cta.primary.href}>{cta.primary.name}</Link>
-            </Button>
-          </div>
         </nav>
+        <div className="hidden md:flex">
+          <Button asChild className="font-bold rounded-full">
+            <Link href={cta.primary.href}>
+              {cta.primary.name}
+              <ArrowRight className="ml-2 h-4 w-4" />
+            </Link>
+          </Button>
+        </div>
         <div className="md:hidden">
           <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
             <SheetTrigger asChild>
@@ -76,9 +79,10 @@ export function Header() {
                       {link.name}
                     </Link>
                   ))}
-                  <Button asChild size="lg" className="mt-8 text-xl font-bold">
+                  <Button asChild size="lg" className="mt-8 text-xl font-bold rounded-full">
                     <Link href={cta.primary.href} onClick={closeMenu}>
                       {cta.primary.name}
+                       <ArrowRight className="ml-2 h-4 w-4" />
                     </Link>
                   </Button>
                 </nav>

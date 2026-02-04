@@ -3,6 +3,9 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 import { siteConfig } from '@/lib/data';
 import { cn } from '@/lib/utils';
+import { Manrope } from 'next/font/google';
+
+const manrope = Manrope({ subsets: ['latin'], variable: '--font-manrope' });
 
 export const metadata: Metadata = {
   title: {
@@ -10,9 +13,9 @@ export const metadata: Metadata = {
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
-  keywords: ['cinematic', 'portfolio', 'creative studio', 'video production'],
-  authors: [{ name: 'Astra Collective' }],
-  creator: 'Astra Collective',
+  keywords: ['creative director', 'portfolio', 'design', 'branding'],
+  authors: [{ name: 'Folioblox' }],
+  creator: 'Folioblox',
   openGraph: {
     type: 'website',
     locale: 'en_US',
@@ -25,14 +28,14 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: siteConfig.name,
     description: siteConfig.description,
-    creator: '@astra_collective', // Replace with actual twitter handle if available
+    creator: '@folioblox',
   },
 };
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#F1F5F9' },
-    { media: '(prefers-color-scheme: dark)', color: '#111827' },
+    { media: '(prefers-color-scheme: dark)', color: '#141414' },
+    { media: '(prefers-color-scheme: light)', color: '#141414' },
   ],
 };
 
@@ -43,15 +46,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&display=swap"
-          rel="stylesheet"
-        />
-      </head>
-      <body className={cn('font-body antialiased', 'min-h-screen bg-background')}>
+      <body className={cn('font-body antialiased min-h-screen bg-background dark', manrope.variable)}>
         {children}
         <Toaster />
       </body>
